@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل دخول - SYRAX Storage</title>
+  <style>
+    body{display:flex;justify-content:center;align-items:center;height:100vh;background:#1f1c2c;color:#fff;font-family:sans-serif;}
+    .box{background:#2a2734;padding:25px;border-radius:12px;text-align:center;width:300px;}
+    input{width:100%;padding:10px;margin:10px 0;border:none;border-radius:8px;}
+    button{padding:10px;width:100%;background:#ff416c;border:none;border-radius:8px;color:#fff;cursor:pointer;}
+    button:hover{background:#ff4b2b;}
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>تسجيل الدخول</h2>
+    <form action="login.php" method="POST">
+      <input type="text" name="realname" placeholder="اسمك الحقيقي" required>
+      <input type="password" name="password" placeholder="كلمة المرور" required>
+      <button type="submit">دخول</button>
+    </form>
+  </div>
+</body>
+</html>
